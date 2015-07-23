@@ -1,5 +1,3 @@
-#AngularJS Material Design Color Generator Wiki
-
 ##Coming Soon
 This section will soon be filled with tons of lovely information for you!
 
