@@ -5,7 +5,7 @@ This section will soon be filled with tons of lovely information for you!
 
 ##Planned Enhancements
 * Design new custom UI with following enhancements in mind:
-* Change <pre> in code views to code editor with syntax highlighting.
+* Change pre tag in code views to code editor with syntax highlighting.
 * Add copy-to-clipboard button to code editor.
 * Change color logic to preserve saturation/brightness and only adjust hue. (TinyColor.js)
 * Improve performance by dynamically creating and destroying the color picker button and UI instead of loading a ton of Divs into the DOM for each color on the screen and hiding them.
